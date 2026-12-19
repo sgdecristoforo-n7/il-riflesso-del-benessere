@@ -1,0 +1,9 @@
+IL RIFLESSO DEL BENESSERE — BOZZA
+Aprire index.html nel browser. Il sito è statico, senza installazioni.
+Pubblicazione GitHub/Netlify: caricare il contenuto di questa cartella mantenendo immagini/.
+CALENDARIO: collegamenti attivi in app.js e negli HTML. Generici -> home TidyCal; riflessologia, decontratturante e linfodrenante -> calendari dedicati. Gli altri servizi usano la home finché non vengono forniti link specifici.
+FOTO: sostituire immagini/studio-provvisorio.webp oppure assegnare foto diverse nei singoli HTML.
+DA COMPLETARE: biografia e qualifiche, contatti e sede, recensioni, prezzi ed eventuali informative applicabili.
+STRETCHING: incluso nelle lezioni posturali come nel catalogo aggiornato; una voce separata potrà essere aggiunta su conferma.
+OFFICE MASSAGE: 35 minuti nel catalogo individuale; per le aziende 15 minuti, formule 2/4/8 ore. Confermare disponibilità della seduta individuale.
+Il catalogo PDF fornito è allegato senza modifiche.
