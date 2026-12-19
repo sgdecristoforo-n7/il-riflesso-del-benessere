@@ -28,3 +28,18 @@ header:focus{outline:none}
 footer{padding-bottom:calc(22px + var(--netlify-reserve) + env(safe-area-inset-bottom,0px))}
 .back-to-top{bottom:calc(var(--netlify-reserve) + 16px + env(safe-area-inset-bottom,0px))}
 @media(max-width:760px){:root{--netlify-reserve:110px}}
+
+/* Recensioni: testimonianze raggruppate per trattamento. */
+.testimonials{padding-bottom:75px}
+.review-group{margin-bottom:55px}
+.review-group:last-child{margin-bottom:0}
+.review-group>h2{font-size:clamp(1.9rem,3vw,2.6rem);padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:25px}
+.testimonial-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;align-items:start}
+.testimonial-card{margin:0;min-width:0;padding:32px;background:var(--paper);border:1px solid var(--line)}
+.review-stars{color:#8a6927;font-size:1.35rem;letter-spacing:.12em;margin-bottom:20px;line-height:1.4}
+.testimonial-card blockquote{margin:0;font-size:1rem;line-height:1.8;overflow-wrap:anywhere}
+.testimonial-card blockquote p{margin-bottom:1rem}
+.testimonial-card blockquote p:last-child{margin-bottom:0}
+.testimonial-card figcaption{margin-top:24px;padding-top:18px;border-top:1px solid var(--line);font-weight:600;color:var(--forest);overflow-wrap:anywhere}
+@media(max-width:900px){.testimonial-grid{grid-template-columns:1fr}}
+@media(max-width:760px){.testimonials{padding-bottom:45px}.review-group{margin-bottom:38px}.testimonial-card{padding:24px}.testimonial-grid{gap:20px}}
