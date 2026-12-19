@@ -43,3 +43,12 @@ footer{padding-bottom:calc(22px + var(--netlify-reserve) + env(safe-area-inset-b
 .testimonial-card figcaption{margin-top:24px;padding-top:18px;border-top:1px solid var(--line);font-weight:600;color:var(--forest);overflow-wrap:anywhere}
 @media(max-width:900px){.testimonial-grid{grid-template-columns:1fr}}
 @media(max-width:760px){.testimonials{padding-bottom:45px}.review-group{margin-bottom:38px}.testimonial-card{padding:24px}.testimonial-grid{gap:20px}}
+/* Recensioni desktop: titoli più compatti, lettura più comoda e schede definite. */
+@media(min-width:1151px){
+  .intro:has(+ .testimonials) h1{font-size:clamp(3rem,5vw,4.75rem)}
+  .review-group>h2{font-size:2.25rem}
+  .testimonial-grid{align-items:stretch}
+  .testimonial-card{background:#fffdf8;border:1px solid #bdc8b8;border-radius:6px;box-shadow:0 4px 16px #2446330a;padding:34px;display:flex;flex-direction:column}
+  .testimonial-card blockquote{font-size:1.125rem;line-height:1.8;flex:1}
+  .testimonial-card figcaption{font-size:1.125rem}
+}
